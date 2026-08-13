@@ -31,7 +31,7 @@ router = APIRouter(prefix="/api")
 # Vercel Services, frontend et backend partagent le même domaine et les
 # requêtes passent par les rewrites internes : le CORS n'entre pas en jeu.
 ALLOWED_ORIGINS = [
-    "https://esmel-soro.vercel.app",
+    "https://esmel-soro.vercel.app", "https://esmelo.vercel.app",
     "http://localhost:5173",
 ]
 

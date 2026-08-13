@@ -34,18 +34,10 @@ export default function Cover({ onEnter }) {
         <div className="cover-meta">
           <div className="cover-meta-block">
             <p className="cover-meta-label">Réalisé par</p>
-            <p className="cover-meta-value">Kouton Vignon Esmel</p>
-            <p className="cover-meta-value">Soro Zonlewa Daouda</p>
+            <p className="cover-meta-value">Kouton Vignon Esmel Yann Kevin</p>
           </div>
-          <div className="cover-meta-block">
-            <p className="cover-meta-label">Cours encadré par</p>
-            <p className="cover-meta-value">Pr. Dabone Yacouba</p>
-          </div>
-          <div className="cover-meta-block">
-            <p className="cover-meta-label">Formation</p>
-            <p className="cover-meta-value">Master 1 — Data Science &amp; IA</p>
-            <p className="cover-meta-value-sub">Université Félix Houphouët-Boigny</p>
-          </div>
+         
+         
         </div>
 
         <button className="cover-cta" onClick={onEnter}>

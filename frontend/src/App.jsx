@@ -31,7 +31,7 @@ export default function App() {
           <span className="brand-mark">K&S</span>
           <div>
             <div className="brand-title">Scoring Satisfaction Client</div>
-            <div className="brand-sub">Kouton Vignon Esmel Yann Kevin · Soro Zonlewa Daouda</div>
+            <div className="brand-sub">Kouton Vignon Esmel Yann Kevin</div>
           </div>
         </button>
         <div className="status-pill">
@@ -88,7 +88,6 @@ export default function App() {
 
       <div className="footer-note">
         <span>Kouton Vignon Esmel Yann Kevin</span>
-        <span>Soro Zonlewa Daouda</span>
       </div>
     </div>
   );
